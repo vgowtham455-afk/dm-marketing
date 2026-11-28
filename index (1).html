@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Professional digital marketing agency offering Social Media Marketing, Google Ads, Web Development, and more." />
+  <title>YourName | Digital Marketing Agency</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: Inter + Syne -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════════════ -->
+  <header class="nav-wrapper" id="navbar">
+    <nav class="nav container">
+      <a href="#home" class="nav-logo">YourName<span class="accent">.</span></a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home"      class="nav-link">Home</a></li>
+        <li><a href="#about"     class="nav-link">About</a></li>
+        <li><a href="#skills"    class="nav-link">Skills</a></li>
+        <li><a href="#services"  class="nav-link">Services</a></li>
+        <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+        <li><a href="#why"       class="nav-link">Why Me</a></li>
+        <li><a href="#contact"   class="nav-link">Contact</a></li>
+      </ul>
+
+      <a href="#contact" class="btn btn-primary nav-cta">Get a Quote</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════════════
+         HERO
+    ═══════════════════════════════════════════════ -->
+    <section class="hero" id="home">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="hero-eyebrow">Digital Marketing Specialist</p>
+          <h1 class="hero-headline">
+            Grow your brand<br />
+            with <span class="hero-highlight">data-driven</span><br />
+            marketing.
+          </h1>
+          <p class="hero-sub">
+            I help businesses scale through smart digital marketing, compelling creative, and performance-led strategy.
+          </p>
+          <div class="hero-actions">
+            <a href="#portfolio" class="btn btn-primary">See My Work</a>
+            <a href="#contact"   class="btn btn-ghost">Start a Project</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="stat-num">[X]+</span>
+              <span class="stat-label">Projects delivered</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">[X]+</span>
+              <span class="stat-label">Happy clients</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">[X]+</span>
+              <span class="stat-label">Years experience</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-card">
+            <div class="hero-card-icon">📈</div>
+            <p class="hero-card-label">Campaign ROI</p>
+            <p class="hero-card-value">[X]% avg uplift</p>
+          </div>
+          <div class="hero-avatar-ring">
+            <!-- Replace src with your actual photo -->
+            <img src="assets/profile.jpg" alt="[Your Name] — Digital Marketing Specialist" class="hero-avatar" onerror="this.style.display='none'" />
+            <div class="hero-avatar-fallback" aria-label="Profile photo placeholder">YN</div>
+          </div>
+          <div class="hero-card hero-card-sm">
+            <div class="hero-card-icon">🎯</div>
+            <p class="hero-card-label">Ads managed</p>
+            <p class="hero-card-value">[X]+ campaigns</p>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll to About section">
+        <span class="scroll-hint-line"></span>
+        <span class="scroll-hint-text">scroll</span>
+      </a>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         ABOUT
+    ═══════════════════════════════════════════════ -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-image-col">
+          <div class="about-img-frame">
+            <!-- Replace src with your actual photo -->
+            <img src="assets/about.jpg" alt="About [Your Name]" class="about-img" onerror="this.style.display='none'" />
+            <div class="about-img-fallback">Photo</div>
+          </div>
+          <div class="about-badge">
+            <span class="about-badge-num">[X]+</span>
+            <span class="about-badge-text">Years of expertise</span>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <p class="section-label">About Me</p>
+          <h2 class="section-heading">Your growth is my mission.</h2>
+          <p class="about-bio">
+            [Replace this paragraph with your personal story — your background, what drives you, and what you bring to every client engagement. Keep it concise: 2–3 sentences max per paragraph.]
+          </p>
+          <p class="about-bio">
+            [Second paragraph: your approach or philosophy — how you work with clients, what makes your process different, and what results you care about delivering.]
+          </p>
+          <ul class="about-tags">
+            <li>Digital Marketing</li>
+            <li>Social Media</li>
+            <li>Google Ads</li>
+            <li>Creative Design</li>
+            <li>Data Analysis</li>
+            <li>Web Development</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Work with me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         SKILLS
+    ═══════════════════════════════════════════════ -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">My Skills</p>
+          <h2 class="section-heading">What I bring to the table.</h2>
+          <p class="section-sub">Every number below is updated from real project results. Replace the percentages with your actual proficiency levels.</p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Replace percentages and label text with your real values -->
+          <div class="skill-item">
+            <div class="skill-meta">
+              <span class="skill-name">Digital Marketing</span>
+              <span class="skill-pct">90%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" style="--pct: 90%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta">
+              <span class="skill-name">Social Media Marketing</span>
+              <span class="skill-pct">88%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" style="--pct: 88%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta">
+              <span class="skill-name">Google Ads Management</span>
+              <span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" style="--pct: 85%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta">
+              <span class="skill-name">Poster Design</span>
+              <span class="skill-pct">80%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" style="--pct: 80%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta">
+              <span class="skill-name">Video Editing</span>
+              <span class="skill-pct">78%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" style="--pct: 78%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta">
+              <span class="skill-name">Data Analysis</span>
+              <span class="skill-pct">82%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" style="--pct: 82%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta">
+              <span class="skill-name">Web Development</span>
+              <span class="skill-pct">75%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" style="--pct: 75%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta">
+              <span class="skill-name">App Development</span>
+              <span class="skill-pct">70%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" style="--pct: 70%"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         SERVICES
+    ═══════════════════════════════════════════════ -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">Services</p>
+          <h2 class="section-heading">How I can help you grow.</h2>
+          <p class="section-sub">From strategy to execution — every service is designed to drive measurable results.</p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon" aria-hidden="true">📣</div>
+            <h3 class="service-title">Digital Marketing</h3>
+            <p class="service-desc">End-to-end digital marketing strategy covering SEO, SEM, email, and paid media — built around your business goals.</p>
+            <a href="#contact" class="service-link">Get started →</a>
+          </div>
+          <div class="service-card">
+            <div class="service-icon" aria-hidden="true">📱</div>
+            <h3 class="service-title">Social Media Marketing</h3>
+            <p class="service-desc">Content planning, community management, and paid social campaigns that build audiences and generate leads.</p>
+            <a href="#contact" class="service-link">Get started →</a>
+          </div>
+          <div class="service-card">
+            <div class="service-icon" aria-hidden="true">🎯</div>
+            <h3 class="service-title">Google Ads Management</h3>
+            <p class="service-desc">Search, Display, Shopping, and YouTube campaigns optimised for conversions and lowest cost per acquisition.</p>
+            <a href="#contact" class="service-link">Get started →</a>
+          </div>
+          <div class="service-card">
+            <div class="service-icon" aria-hidden="true">🖼️</div>
+            <h3 class="service-title">Poster Design</h3>
+            <p class="service-desc">Eye-catching print and digital posters — event promos, product launches, and brand awareness creatives.</p>
+            <a href="#contact" class="service-link">Get started →</a>
+          </div>
+          <div class="service-card">
+            <div class="service-icon" aria-hidden="true">🎬</div>
+            <h3 class="service-title">Video Editing</h3>
+            <p class="service-desc">Professional edits for reels, ads, YouTube, and corporate videos — storytelling that holds attention.</p>
+            <a href="#contact" class="service-link">Get started →</a>
+          </div>
+          <div class="service-card">
+            <div class="service-icon" aria-hidden="true">📊</div>
+            <h3 class="service-title">Data Analysis</h3>
+            <p class="service-desc">Turn your marketing data into clear insights and actionable reports that guide smarter decisions.</p>
+            <a href="#contact" class="service-link">Get started →</a>
+          </div>
+          <div class="service-card">
+            <div class="service-icon" aria-hidden="true">💻</div>
+            <h3 class="service-title">Web Development</h3>
+            <p class="service-desc">Fast, responsive, and conversion-optimised websites built with clean code and strong UX foundations.</p>
+            <a href="#contact" class="service-link">Get started →</a>
+          </div>
+          <div class="service-card">
+            <div class="service-icon" aria-hidden="true">📲</div>
+            <h3 class="service-title">App Development</h3>
+            <p class="service-desc">Mobile-first applications designed for performance, usability, and seamless user experience.</p>
+            <a href="#contact" class="service-link">Get started →</a>
+          </div>
+          <div class="service-card">
+            <div class="service-icon" aria-hidden="true">🤝</div>
+            <h3 class="service-title">Social Media Management</h3>
+            <p class="service-desc">Full-service account management — scheduling, engagement, analytics, and growth across all major platforms.</p>
+            <a href="#contact" class="service-link">Get started →</a>
+          </div>
+          <div class="service-card">
+            <div class="service-icon" aria-hidden="true">🧩</div>
+            <h3 class="service-title">Supporting Teams</h3>
+            <p class="service-desc">Embedded marketing support for in-house teams — strategy, execution, and training to lift your team's capability.</p>
+            <a href="#contact" class="service-link">Get started →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         PORTFOLIO
+    ═══════════════════════════════════════════════ -->
+    <section class="section section-alt" id="portfolio">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">Portfolio</p>
+          <h2 class="section-heading">Work I'm proud of.</h2>
+          <p class="section-sub">Replace the placeholders below with your actual projects. Add real screenshots and results.</p>
+        </div>
+
+        <div class="portfolio-filter">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="social">Social Media</button>
+          <button class="filter-btn" data-filter="ads">Ads</button>
+          <button class="filter-btn" data-filter="design">Design</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+        </div>
+
+        <div class="portfolio-grid" id="portfolioGrid">
+          <!-- Project 1 -->
+          <article class="portfolio-card" data-category="social">
+            <div class="portfolio-thumb">
+              <img src="assets/project-1.jpg" alt="[Project 1 name]" loading="lazy" onerror="this.parentElement.classList.add('no-img')" />
+              <div class="portfolio-overlay">
+                <p class="portfolio-tag">Social Media</p>
+                <h3 class="portfolio-title">[Project Name 1]</h3>
+                <p class="portfolio-result">[Result: e.g. +40% engagement in 3 months]</p>
+                <a href="#contact" class="btn btn-sm">View Case Study</a>
+              </div>
+            </div>
+          </article>
+          <!-- Project 2 -->
+          <article class="portfolio-card" data-category="ads">
+            <div class="portfolio-thumb">
+              <img src="assets/project-2.jpg" alt="[Project 2 name]" loading="lazy" onerror="this.parentElement.classList.add('no-img')" />
+              <div class="portfolio-overlay">
+                <p class="portfolio-tag">Google Ads</p>
+                <h3 class="portfolio-title">[Project Name 2]</h3>
+                <p class="portfolio-result">[Result: e.g. 3× ROAS in 60 days]</p>
+                <a href="#contact" class="btn btn-sm">View Case Study</a>
+              </div>
+            </div>
+          </article>
+          <!-- Project 3 -->
+          <article class="portfolio-card" data-category="design">
+            <div class="portfolio-thumb">
+              <img src="assets/project-3.jpg" alt="[Project 3 name]" loading="lazy" onerror="this.parentElement.classList.add('no-img')" />
+              <div class="portfolio-overlay">
+                <p class="portfolio-tag">Poster Design</p>
+                <h3 class="portfolio-title">[Project Name 3]</h3>
+                <p class="portfolio-result">[Result: e.g. Campaign for 500+ attendee event]</p>
+                <a href="#contact" class="btn btn-sm">View Case Study</a>
+              </div>
+            </div>
+          </article>
+          <!-- Project 4 -->
+          <article class="portfolio-card" data-category="web">
+            <div class="portfolio-thumb">
+              <img src="assets/project-4.jpg" alt="[Project 4 name]" loading="lazy" onerror="this.parentElement.classList.add('no-img')" />
+              <div class="portfolio-overlay">
+                <p class="portfolio-tag">Web Development</p>
+                <h3 class="portfolio-title">[Project Name 4]</h3>
+                <p class="portfolio-result">[Result: e.g. 2× conversion rate improvement]</p>
+                <a href="#contact" class="btn btn-sm">View Case Study</a>
+              </div>
+            </div>
+          </article>
+          <!-- Project 5 -->
+          <article class="portfolio-card" data-category="social">
+            <div class="portfolio-thumb">
+              <img src="assets/project-5.jpg" alt="[Project 5 name]" loading="lazy" onerror="this.parentElement.classList.add('no-img')" />
+              <div class="portfolio-overlay">
+                <p class="portfolio-tag">Social Media</p>
+                <h3 class="portfolio-title">[Project Name 5]</h3>
+                <p class="portfolio-result">[Result placeholder]</p>
+                <a href="#contact" class="btn btn-sm">View Case Study</a>
+              </div>
+            </div>
+          </article>
+          <!-- Project 6 -->
+          <article class="portfolio-card" data-category="ads">
+            <div class="portfolio-thumb">
+              <img src="assets/project-6.jpg" alt="[Project 6 name]" loading="lazy" onerror="this.parentElement.classList.add('no-img')" />
+              <div class="portfolio-overlay">
+                <p class="portfolio-tag">Ads</p>
+                <h3 class="portfolio-title">[Project Name 6]</h3>
+                <p class="portfolio-result">[Result placeholder]</p>
+                <a href="#contact" class="btn btn-sm">View Case Study</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         WHY CHOOSE ME
+    ═══════════════════════════════════════════════ -->
+    <section class="section" id="why">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">Why Choose Me</p>
+          <h2 class="section-heading">What makes working with me different.</h2>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-card">
+            <div class="why-num">01</div>
+            <h3 class="why-title">Results over vanity metrics</h3>
+            <p class="why-desc">Every campaign is tied to a business outcome — revenue, leads, or retention. No reports that look good but mean nothing.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-num">02</div>
+            <h3 class="why-title">Full-stack capability</h3>
+            <p class="why-desc">From strategy and creative to code and analytics — one person who understands the whole funnel, not just one piece of it.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-num">03</div>
+            <h3 class="why-title">Transparent communication</h3>
+            <p class="why-desc">Clear timelines, honest progress updates, and plain-English reports. You'll always know exactly where things stand.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-num">04</div>
+            <h3 class="why-title">Data-led decisions</h3>
+            <p class="why-desc">Every recommendation is backed by data. Strategies are tested, measured, and refined — not guessed.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-num">05</div>
+            <h3 class="why-title">Fast turnaround</h3>
+            <p class="why-desc">Responsive to your team and your deadlines. You won't be waiting a week for a reply or chasing deliverables.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-num">06</div>
+            <h3 class="why-title">Long-term partnership</h3>
+            <p class="why-desc">Not a one-time vendor. I invest in understanding your brand so the work keeps getting better over time.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         CONTACT
+    ═══════════════════════════════════════════════ -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">Contact</p>
+          <h2 class="section-heading">Let's talk about your project.</h2>
+          <p class="section-sub">Fill in the form and I'll be in touch within one business day.</p>
+        </div>
+
+        <div class="contact-layout">
+          <!-- Contact Info -->
+          <div class="contact-info">
+            <div class="contact-info-item">
+              <span class="contact-info-icon" aria-hidden="true">📧</span>
+              <div>
+                <p class="contact-info-label">Email</p>
+                <a href="mailto:your@email.com" class="contact-info-value">your@email.com</a>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <span class="contact-info-icon" aria-hidden="true">📞</span>
+              <div>
+                <p class="contact-info-label">Phone</p>
+                <a href="tel:+911234567890" class="contact-info-value">+91 [Your Number]</a>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <span class="contact-info-icon" aria-hidden="true">📍</span>
+              <div>
+                <p class="contact-info-label">Location</p>
+                <p class="contact-info-value">[Your City, Country]</p>
+              </div>
+            </div>
+            <div class="contact-socials">
+              <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+              <a href="#" class="social-link" aria-label="Instagram">ig</a>
+              <a href="#" class="social-link" aria-label="Twitter / X">𝕏</a>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <form class="contact-form" id="contactForm" novalidate>
+            <!-- Honeypot spam prevention (hidden from real users) -->
+            <div class="hp-field" aria-hidden="true">
+              <label for="hp_website">Website</label>
+              <input type="text" id="hp_website" name="hp_website" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="fullName">Full Name <span class="required">*</span></label>
+                <input class="form-input" type="text" id="fullName" name="fullName"
+                       placeholder="Jane Smith" required autocomplete="name" />
+                <span class="form-error" id="fullName-err"></span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="email">Email Address <span class="required">*</span></label>
+                <input class="form-input" type="email" id="email" name="email"
+                       placeholder="jane@example.com" required autocomplete="email" />
+                <span class="form-error" id="email-err"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="phone">Phone Number <span class="required">*</span></label>
+                <input class="form-input" type="tel" id="phone" name="phone"
+                       placeholder="+91 98765 43210" required autocomplete="tel" />
+                <span class="form-error" id="phone-err"></span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="company">Company Name</label>
+                <input class="form-input" type="text" id="company" name="company"
+                       placeholder="Acme Ltd (optional)" autocomplete="organization" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="service">Required Service <span class="required">*</span></label>
+              <select class="form-input form-select" id="service" name="service" required>
+                <option value="" disabled selected>Select a service…</option>
+                <option value="Digital Marketing">Digital Marketing</option>
+                <option value="Social Media Marketing">Social Media Marketing</option>
+                <option value="Google Ads Management">Google Ads Management</option>
+                <option value="Poster Design">Poster Design</option>
+                <option value="Video Editing">Video Editing</option>
+                <option value="Data Analysis">Data Analysis</option>
+                <option value="Web Development">Web Development</option>
+                <option value="App Development">App Development</option>
+                <option value="Social Media Management">Social Media Management</option>
+                <option value="Supporting Teams">Supporting Teams</option>
+                <option value="Other">Other / Multiple Services</option>
+              </select>
+              <span class="form-error" id="service-err"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="message">Project Description</label>
+              <textarea class="form-input form-textarea" id="message" name="message"
+                        placeholder="Tell me about your project, goals, timeline, or budget (optional)" rows="4"></textarea>
+            </div>
+
+            <div class="form-group form-group-check">
+              <label class="form-check-label">
+                <input type="checkbox" id="consent" name="consent" required />
+                <span class="form-check-text">
+                  I consent to being contacted about my enquiry. <span class="required">*</span>
+                </span>
+              </label>
+              <span class="form-error" id="consent-err"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
+              <span class="btn-label">Send Enquiry</span>
+              <span class="btn-spinner" aria-hidden="true"></span>
+            </button>
+
+            <div class="form-status" id="formStatus" role="alert" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="nav-logo">YourName<span class="accent">.</span></a>
+        <p class="footer-tagline">Digital growth, delivered.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <p class="footer-copy">
+        &copy; <span id="footerYear"></span> YourName. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
